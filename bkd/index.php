@@ -11,7 +11,7 @@ $nidn = $_SESSION["nidn"] ?? '';
 $m    = $_GET["m"] ?? '';
 $a    = $_GET["a"] ?? '';
  
-if (empty($user_level)) {
+if (empty($nidn)) {
     login();
 } else {
     if ($m=='') { dashaboard(); }
@@ -20,7 +20,7 @@ if (empty($user_level)) {
 
 // fungsi menampilkan halaman login
 function login() {
-    
+
 }
 
 // fungsi menampilkan dashboard
