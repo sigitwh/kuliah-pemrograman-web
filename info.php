@@ -1,5 +1,6 @@
 <?php
 
-phpinfo();
+echo "Maaf tidak bisa ya";
+exit();
 
 ?>
